@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Daily Paper — 2027-01-01</title>
+<title>Daily Paper — 2027-01-02</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@300..700&display=swap" rel="stylesheet">
@@ -267,30 +267,113 @@ a{color:var(--primary)}
     <p class="hero-label">Management Science Daily Digest</p>
     <h1 class="hero-title">Today's Papers</h1>
     <div class="hero-meta">
-      <span class="hero-date">2027-01-01</span>
+      <span class="hero-date">2027-01-02</span>
+      
+      <span class="badge">1 paper</span>
       
     </div>
   </section>
 
   
+  <!-- ── FILTER BAR ── -->
+  <div class="filter-bar" id="filter-bar">
+    <span class="filter-label">Filter:</span>
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="0">★ Priority</button>
+    <button class="filter-btn" data-filter="1">NLP/Text</button>
+    <button class="filter-btn" data-filter="2">Quant</button>
+    <span class="filter-label" style="margin-left:.5rem">Sort:</span>
+    <button class="filter-btn active" data-sort="tier">By Tier</button>
+    <button class="filter-btn" data-sort="date">Newest</button>
+    <button class="filter-btn" data-sort="venue">Venue</button>
+    <input class="search-input" type="search" id="search-input" placeholder="Search titles, authors, venue…" aria-label="Search papers">
+  </div>
+  
 
   <!-- ── PAPERS LIST ── -->
   <section class="papers-list" id="papers-list" aria-label="Papers">
   
-    <div class="empty-state">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
-      </svg>
-      <h3>No new papers today</h3>
-      <p>No unseen papers matched your criteria. Check back tomorrow.</p>
+  
+  
+  
+  
+  
+    
+    <section class="tier-group">
+    <div class="tier-section-header" data-tier="4">
+      <span class="section-dot"></span>
+      <span>Management Science — General</span>
     </div>
+    
+  
+    <article class="paper-card" data-tier="4" data-date="2026-06-22" data-venue="Inf." data-title="large language model adoption: systematic review, theoretical frameworks, and meta-analytic evidence" data-authors="k. achuthan, vysakh kani kolil, kai-yu tang, r. raman" data-paper-id="9ce058ef658b874de159571a678525073d71e330" data-paper-title="Large Language Model Adoption: Systematic Review, Theoretical Frameworks, and Meta-Analytic Evidence">
+      <p class="paper-number">1</p>
+      
+      <span class="tier-badge" data-tier="4">Management</span>
+      
+      <h2 class="paper-title">
+        <a href="https://doi.org/10.3390/info17060615" target="_blank" rel="noopener noreferrer">Large Language Model Adoption: Systematic Review, Theoretical Frameworks, and Meta-Analytic Evidence</a>
+      </h2>
+      <div class="paper-meta">
+        <span class="paper-venue">Inf.</span>
+        
+        <span class="paper-dot">·</span>
+        <span>K. Achuthan, Vysakh Kani Kolil, Kai-Yu Tang, R. Raman</span>
+        
+        
+        <span class="paper-dot">·</span>
+        <span>2026-06-22</span>
+        
+      </div>
+
+      
+      <div class="tldr-chip">
+        <strong>TL;DR</strong>
+        <span>The study underscores the importance of facilitating conditions, infrastructure, and organizational readiness for enabling sustained use while also drawing attention to gaps in addressing perceived risks, privacy concerns, and ethical implications.</span>
+      </div>
+      
+
+      
+      <div class="summary-grid">
+        
+        <div class="summary-block">
+          <p class="summary-block-label">Problem</p>
+          <p class="summary-block-text">LLM summarisation failed.</p>
+        </div>
+        
+        
+        
+      </div>
+      
+
+      
+      <button class="abstract-toggle" aria-expanded="false" aria-controls="abstract-1">
+        Abstract
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="abstract-body" id="abstract-1" role="region">The adoption of large language models (LLMs) is reshaping how organizations approach automation, decision-making, and user engagement across sectors. This study investigates the trends, theoretical frameworks, and adoption factors influencing the integration of LLMs in five key domains: education, commerce, banking, healthcare, and service. By employing a systematic literature review and meta-analysis, this paper synthesizes research published between 2022 and early 2026, corresponding to the period when LLMs became widely accessible for public and enterprise use, to evaluate both conceptual and empirical dimensions of LLM adoption. The review identifies the Technology Acceptance Model and the Unified Theory of Acceptance and Use of Technology, including its extensions, as the most frequently applied frameworks. It also highlights the growing incorporation of complementary models such as the diffusion of innovation, the information system success model, and self-determination theory. The meta-analysis examines 59 pairwise relationships drawn from 154 studies with a cumulative sample size of 88,886 participants. Using correlation coefficients, I2 statistics, and Egger’s test, the analysis reveals strong, consistent associations between behavioral intention and both use behavior and actual use, while also identifying high heterogeneity across contexts. Constructs such as trust, hedonic motivation, and personal innovativeness emerged as influential but were underrepresented in the theoretical modeling. The study underscores the importance of facilitating conditions, infrastructure, and organizational readiness for enabling sustained use while also drawing attention to gaps in addressing perceived risks, privacy concerns, and ethical implications.</div>
+      
+      <div class="feedback-row" role="group" aria-label="Rate this paper">
+        <span class="feedback-label">Was this relevant?</span>
+        <button class="feedback-btn" data-vote="up" data-pid="9ce058ef658b874de159571a678525073d71e330" data-ptitle="Large Language Model Adoption: Systematic Review, Theoretical Frameworks, and Meta-Analytic Evidence" aria-label="Thumbs up" title="Mark as relevant">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14z"/><path d="M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+          <span class="btn-count"></span>
+        </button>
+        <button class="feedback-btn" data-vote="down" data-pid="9ce058ef658b874de159571a678525073d71e330" data-ptitle="Large Language Model Adoption: Systematic Review, Theoretical Frameworks, and Meta-Analytic Evidence" aria-label="Thumbs down" title="Mark as not relevant">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3H10z"/><path d="M17 2h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17"/></svg>
+          <span class="btn-count"></span>
+        </button>
+      </div>
+    </article>
+  
+  </section>
   
   </section>
 </div>
 </main>
 
 <footer class="site-footer">
-  <span>Daily Paper · 2027-01-01</span>
+  <span>Daily Paper · 2027-01-02</span>
   <div class="footer-links">
     <a href="archive.html">Archive</a>
     <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
